@@ -104,6 +104,7 @@ in
       awscli2
       bat
       bazel-watcher
+      buildkite-cli
       bfs
       bottom
       brightnessctl
