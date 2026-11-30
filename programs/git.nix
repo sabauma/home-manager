@@ -46,6 +46,7 @@ in
 
       # Don't make me stash before a rebase
       rebase.autostash = true;
+      rebase.updateRefs = true;
 
       # Automatically delete remote tracking branches that have been deleted
       fetch.prune = true;
