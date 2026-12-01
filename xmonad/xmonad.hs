@@ -195,8 +195,8 @@ myKeys conf@XConfig {XMonad.modMask = modm} = M.fromList $
     , ((noModMask , xF86XK_AudioLowerVolume)  , void (lowerVolume 2))
     , ((noModMask , xF86XK_AudioRaiseVolume)  , void (raiseVolume 2))
     , ((noModMask , xF86XK_AudioMute)         , void toggleMute)
-    , ((noModMask , xF86XK_MonBrightnessUp)   , spawn "light -A 10")
-    , ((noModMask , xF86XK_MonBrightnessDown) , spawn "light -U 10")
+    , ((noModMask , xF86XK_MonBrightnessUp)   , spawn "brightnessctl set +10%")
+    , ((noModMask , xF86XK_MonBrightnessDown) , spawn "brightnessctl set 10%-")
 
     -- Set working directory for a workspace
     , ((modm      , xK_d) , changeDirPrompt)
