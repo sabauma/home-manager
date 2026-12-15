@@ -113,9 +113,6 @@ in
     xclip
     yt-dlp
 
-    # Gnome tools
-    gnome-screenshot
-
     # Preferred shell
     fish
 
